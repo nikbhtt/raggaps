@@ -1,0 +1,5 @@
+{
+  "parental": ["paternity", "maternity"],
+  "internet": ["broadband", "wifi"],
+  "refresh": ["replacement", "replace"]
+}
