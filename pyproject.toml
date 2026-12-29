@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "raggaps"
+version = "0.1.0"
+description = "Find the questions your RAG system cannot answer: failed queries from retrieval logs, grouped into a ranked content-gap list"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Nikhil Bhatt"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+raggaps = "raggaps.cli:main"
+
+[tool.setuptools]
+packages = ["raggaps"]
